@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "nama": "Makan",
+        "kategori": "Konsumsi",
+        "jumlah": 15000
+    },
+    {
+        "id": 2,
+        "nama": "Bensin",
+        "kategori": "Transportasi",
+        "jumlah": 20000
+    },
+    {
+        "id": 4,
+        "nama": "Internet",
+        "kategori": "Tagihan",
+        "jumlah": 50000
+    },
+    {
+        "id": 5,
+        "nama": "Parkir",
+        "kategori": "Transportasi",
+        "jumlah": 5000
+    },
+    {
+        "id": 6,
+        "nama": "Buku",
+        "kategori": "Pendidikan",
+        "jumlah": 100000
+    },
+    {
+        "id": 7,
+        "nama": "alat tulis",
+        "kategori": "pendidikan",
+        "jumlah": 2500
+    },
+    {
+        "id": 8,
+        "nama": "kuota",
+        "kategori": "Tagihan",
+        "jumlah": 30000
+    },
+    {
+        "id": 9,
+        "nama": "Makan",
+        "kategori": "cemilan",
+        "jumlah": 5000
+    },
+    {
+        "id": 11,
+        "nama": "KRS (Kartu Rencana Studi)",
+        "kategori": "Akademik",
+        "jumlah": 100000
+    },
+    {
+        "id": 12,
+        "nama": "Listrik",
+        "kategori": "Tagihan",
+        "jumlah": 300000
+    },
+    {
+        "id": 13,
+        "nama": "Penghapus",
+        "kategori": "Akademik",
+        "jumlah": 10000
+    },
+    {
+        "id": 14,
+        "nama": "Pensil",
+        "kategori": "Akademik",
+        "jumlah": 1000
+    }
+]

@@ -1,0 +1,13 @@
+id,nama,kategori,jumlah
+1,Makan,Konsumsi,15000
+2,Bensin,Transportasi,20000
+4,Internet,Tagihan,50000
+5,Parkir,Transportasi,5000
+6,Buku,Pendidikan,100000
+7,alat tulis,pendidikan,2500
+8,kuota,Tagihan,30000
+9,Makan,cemilan,5000
+11,KRS (Kartu Rencana Studi),Akademik,100000
+12,Listrik,Tagihan,300000
+13,Penghapus,Akademik,10000
+14,Pensil,Akademik,1000
