@@ -77,13 +77,13 @@ Dengan pembagian tersebut, program menjadi lebih terstruktur dan setiap bagian m
 
 ====CARA MENGGUNAKAN PROGRAM====
 
-## Cara Menjalankan dan Menggunakan Program
+## Cara Menjalankan dan Menggunakan Program ##
 
-### A. Persiapan
+A. Persiapan
 
 Sebelum menjalankan aplikasi, pastikan Python sudah terinstal pada komputer. Selanjutnya, buka folder proyek `Aplikasi_Pengeluaran` menggunakan Visual Studio Code.
 
-### B. Menjalankan Program
+ B. Menjalankan Program
 
 1. Buka Visual Studio Code.
 2. Pilih folder proyek `Aplikasi_Pengeluaran`.
@@ -91,42 +91,42 @@ Sebelum menjalankan aplikasi, pastikan Python sudah terinstal pada komputer. Sel
 4. Pastikan terminal berada di dalam folder utama proyek, yaitu `Aplikasi_Pengeluaran`.
 5. Ketik perintah berikut:
 
-   ```bash
+
    python main.py
-   ```
+
 
 6. Tekan Enter untuk menjalankan program.
 7. Setelah program berjalan, menu utama aplikasi akan ditampilkan.
 
-### C. Menggunakan Fitur Aplikasi
+### C. Menggunakan Fitur Aplikasi ###
 
-**1. Melihat Daftar Pengeluaran**
+1. Melihat Daftar Pengeluaran
 
 - Pilih menu nomor 1.
 - Program akan menampilkan seluruh data pengeluaran yang tersimpan.
 - Data yang ditampilkan meliputi ID, nama pengeluaran, kategori, dan jumlah pengeluaran.
 
-**2. Mencari Pengeluaran Berdasarkan Nama**
+2. Mencari Pengeluaran Berdasarkan Nama
 
 - Pilih menu nomor 2.
 - Masukkan kata kunci nama pengeluaran yang ingin dicari.
 - Program akan menampilkan data yang sesuai dengan kata kunci tersebut.
 - Jika kata kunci tidak diisi, program akan menampilkan pesan bahwa kata kunci pencarian tidak boleh kosong.
 
-**3. Memfilter Pengeluaran Berdasarkan Kategori**
+3. Memfilter Pengeluaran Berdasarkan Kategori
 
 - Pilih menu nomor 3.
 - Masukkan kategori pengeluaran yang ingin ditampilkan.
 - Program akan menampilkan data berdasarkan kategori yang dimasukkan.
 - Jika kategori tidak diisi, program akan menampilkan pesan bahwa kategori tidak boleh kosong.
 
-**4. Menghitung Total Seluruh Pengeluaran**
+4. Menghitung Total Seluruh Pengeluaran
 
 - Pilih menu nomor 4.
 - Program akan menghitung seluruh jumlah pengeluaran yang tersimpan.
 - Hasil perhitungan total pengeluaran akan ditampilkan pada terminal.
 
-**5. Menambahkan Data Pengeluaran Baru**
+5. Menambahkan Data Pengeluaran Baru
 
 - Pilih menu nomor 5.
 - Masukkan nama pengeluaran.
@@ -135,7 +135,7 @@ Sebelum menjalankan aplikasi, pastikan Python sudah terinstal pada komputer. Sel
 - Program akan menambahkan data baru ke dalam daftar pengeluaran dan memberikan ID untuk data tersebut.
 - Data yang berhasil ditambahkan akan disimpan ke dalam file penyimpanan aplikasi.
 
-**6. Menghapus Data Pengeluaran Berdasarkan ID**
+6. Menghapus Data Pengeluaran Berdasarkan ID
 
 - Pilih menu nomor 6.
 - Masukkan ID dari data pengeluaran yang ingin dihapus.
@@ -143,13 +143,13 @@ Sebelum menjalankan aplikasi, pastikan Python sudah terinstal pada komputer. Sel
 - Jika ID ditemukan, data akan dihapus dari daftar pengeluaran dan perubahan disimpan.
 - Jika ID tidak valid, program akan menampilkan pesan kesalahan.
 
-**7. Melihat Rekapitulasi Pengeluaran per Kategori**
+7. Melihat Rekapitulasi Pengeluaran per Kategori
 
 - Pilih menu nomor 7.
 - Program akan mengelompokkan data pengeluaran berdasarkan kategori.
 - Selanjutnya, program menampilkan total pengeluaran dari setiap kategori.
 
-### D. Penyimpanan Data
+### D. Penyimpanan Data ###
 
 Aplikasi menggunakan dua format file untuk menyimpan data, yaitu CSV dan JSON. Kedua file tersebut berada di dalam folder `data/`.
 
@@ -158,7 +158,7 @@ Aplikasi menggunakan dua format file untuk menyimpan data, yaitu CSV dan JSON. K
 
 Ketika data pengeluaran ditambahkan atau dihapus, perubahan akan disimpan melalui mekanisme penyimpanan aplikasi. Data tersebut dapat dibaca kembali ketika aplikasi dijalankan.
 
-### E. Menangani Kesalahan Input
+### E. Menangani Kesalahan Input ###
 
 Aplikasi memiliki validasi dan penanganan kesalahan untuk beberapa kondisi, antara lain:
 
@@ -169,3 +169,29 @@ Aplikasi memiliki validasi dan penanganan kesalahan untuk beberapa kondisi, anta
 - Kesalahan saat membaca atau menyimpan file CSV dan JSON ditangani menggunakan mekanisme exception handling.
 
 Dengan adanya validasi tersebut, pengguna dapat mengetahui kesalahan input melalui pesan yang ditampilkan pada terminal.
+
+Referensi dan Bantuan AI
+
+1. Sumber Referensi
+
+Python Documentation: https://docs.python.org/3/
+
+Python CSV Documentation: https://docs.python.org/3/library/csv.html
+
+Python JSON Documentation: https://docs.python.org/3/library/json.html
+
+2. Library dan Modul
+
+Aplikasi menggunakan modul bawaan Python (Standard Library):
+
+csv: untuk membaca dan menyimpan data CSV.
+
+json: untuk membaca dan menyimpan data JSON.
+
+os: untuk mengelola folder dan memeriksa keberadaan file.
+
+Aplikasi tidak menggunakan library eksternal.
+
+3. Bantuan AI
+
+Pengembangan aplikasi ini menggunakan bantuan ChatGPT dari OpenAI sebagai alat bantuan untuk memahami struktur program, memperbaiki program dan penyusunan laporan. 
